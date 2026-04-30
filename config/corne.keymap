@@ -13,6 +13,7 @@
                 compatible = "zmk,keymap";
 
                 default_layer {
+                        display-name= "Base";
 // -----------------------------------------------------------------------------------------
 // |  TAB |  Q  |  W  |  E  |  R  |  T  |   |  Y  |  U   |  I  |  O  |  P  | ESC  |
 // | CTRL |  A  |  S  |  D  |  F  |  G  |   |  H  |  J   |  K  |  L  |  ;  |  '   |
@@ -26,6 +27,7 @@
                         >;
                 };
                 lower_layer {
+                        display-name= "num";
 // -----------------------------------------------------------------------------------------
 // | BTCLR | BT1 | BT2 | BT3 | BT4 | DEL |   |     |  7  |  8  |  9  |  *  |  =   |
 // | std un|     |     | Up  |     |  [  |   |  ]  |  4  |  5  |  6  |  +  |  -   |
@@ -40,16 +42,17 @@
                 };
 
                 raise_layer {
+                        display-name= "sym";
 // -----------------------------------------------------------------------------------------
 // |  TAB |  !     |  @  |  #  |  $  |  %  |   |  ^  |  &  |  *  |  (  |  )  | BKSP |
 // | CTRL |  PON   | BLE |     |     |     |   |  -  |  =  |  [  |  ]  |  \  |  `   |
 // | SHFT |  POFF  | USB |     |     |     |   |  _  |  +  |  {  |  }  | "|" |  ~   |
 //                    | GUI |     | SPC |   | ENT |     | ALT |
                         bindings = <
-   &kp  TAB  &kp EXCL           &kp AT &kp HASH &kp DLLR &kp PRCNT   &kp CARET &kp AMPS  &kp KP_MULTIPLY &kp LPAR &kp RPAR &kp BSPC
-   &kp LCTRL &ext_power EP_ON   &out OUT_BLE &trans   &trans   &trans      &kp MINUS &kp EQUAL &kp LBKT        &kp RBKT &kp BSLH &kp GRAVE
-   &kp LSHFT &ext_power EP_OFF  &out OUT_USB &trans   &trans   &trans      &kp UNDER &kp PLUS  &kp LBRC        &kp RBRC &kp PIPE &kp TILDE
-                    	     &kp LGUI &trans   &kp SPACE   &kp RET   &trans    &kp RALT
+   &kp  TAB  &kp EXCL           &kp AT          &kp HASH &kp DLLR &kp PRCNT   &kp CARET &kp AMPS  &kp KP_MULTIPLY &kp LPAR &kp RPAR &kp BSPC
+   &kp LCTRL &ext_power EP_ON   &out OUT_BLE    &trans   &trans   &trans      &kp MINUS &kp EQUAL &kp LBKT        &kp RBKT &kp BSLH &kp GRAVE
+   &kp LSHFT &ext_power EP_OFF  &out OUT_USB    &trans   &trans   &trans      &kp UNDER &kp PLUS  &kp LBRC        &kp RBRC &kp PIPE &kp TILDE
+                    	     &kp LGUI &trans   &kp SPACE                        &kp RET   &trans    &kp RALT
                         >;
                 };
         };
